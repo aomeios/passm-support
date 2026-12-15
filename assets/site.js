@@ -1,6 +1,6 @@
 (function () {
   var SUPPORTED = ["zh", "en", "ja"];
-  var SUPPORT_EMAIL = "coolcrist@gmail.com";
+  var SUPPORT_EMAIL = "aomeios.support@gmail.com";
 
   function detectInitialLang() {
     try {
@@ -173,67 +173,6 @@
         for (var k = 0; k < items.length; k++) {
           var text = items[k].textContent.toLowerCase();
           items[k].style.display = (!q || text.indexOf(q) !== -1) ? "" : "none";
-        }
-      });
-    }
-
-    var androidModal = document.getElementById("android-modal");
-    var lastModalTrigger = null;
-
-    function openAndroidModal(trigger) {
-      if (!androidModal) return;
-      lastModalTrigger = trigger || document.activeElement;
-      androidModal.classList.add("open");
-      androidModal.setAttribute("aria-hidden", "false");
-      document.body.classList.add("modal-open");
-      var closeBtn = androidModal.querySelector("[data-close-android-modal]");
-      if (closeBtn) closeBtn.focus();
-    }
-
-    function closeAndroidModal() {
-      if (!androidModal || !androidModal.classList.contains("open")) return;
-      androidModal.classList.remove("open");
-      androidModal.setAttribute("aria-hidden", "true");
-      document.body.classList.remove("modal-open");
-      if (window.location.hash === "#android-early-access" && window.history && window.history.replaceState) {
-        window.history.replaceState(null, "", window.location.pathname + window.location.search);
-      }
-      if (lastModalTrigger && typeof lastModalTrigger.focus === "function") {
-        lastModalTrigger.focus();
-      }
-    }
-
-    if (androidModal) {
-      var openBtns = document.querySelectorAll("[data-open-android-modal]");
-      for (var m = 0; m < openBtns.length; m++) {
-        openBtns[m].addEventListener("click", function (e) {
-          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
-          e.preventDefault();
-          openAndroidModal(this);
-        });
-      }
-
-      var closeBtns = androidModal.querySelectorAll("[data-close-android-modal]");
-      for (var x = 0; x < closeBtns.length; x++) {
-        closeBtns[x].addEventListener("click", closeAndroidModal);
-      }
-
-      androidModal.addEventListener("click", function (e) {
-        if (e.target === androidModal) closeAndroidModal();
-      });
-
-      document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && androidModal.classList.contains("open")) {
-          closeAndroidModal();
-        }
-      });
-
-      if (window.location.hash === "#android-early-access") {
-        openAndroidModal(null);
-      }
-      window.addEventListener("hashchange", function () {
-        if (window.location.hash === "#android-early-access") {
-          openAndroidModal(null);
         }
       });
     }

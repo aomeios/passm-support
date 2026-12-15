@@ -38,7 +38,7 @@ PassM 是一款純離線、零知識（Zero-Knowledge）的本地密碼與私密
 若您對本隱私權政策或產品安全性有任何疑問，請透過以下公開管道聯繫我們（**切勿在信件或問題單中提供您的主密碼或 `.passmbak` 備份檔**）：
 - **客服與支援頁面**：`https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
 - **公開問題回報（GitHub Issues）**：`https://github.com/aomeios/passm-support/issues`
-- **聯絡信箱**：`coolcrist@gmail.com`
+- **聯絡信箱**：`aomeios.support@gmail.com`
 
 ---
 
@@ -73,7 +73,7 @@ PassM is a strictly offline, zero-knowledge local password and secret manager. *
 If you have any questions regarding this Privacy Policy, please contact us (**never include your Master Password or `.passmbak` backup files**):
 - **Support Page**: `https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
 - **Issue Tracker**: `https://github.com/aomeios/passm-support/issues`
-- **Email**: `coolcrist@gmail.com`
+- **Email**: `aomeios.support@gmail.com`
 
 ---
 
@@ -100,4 +100,4 @@ PassM は完全オフライン・ゼロ知識（Zero-Knowledge）設計のロー
 - お問い合わせ先（**マスターパスワードや `.passmbak` バックアップファイルは絶対に送信しないでください**）：
   - **サポートページ**：`https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
   - **GitHub Issues**：`https://github.com/aomeios/passm-support/issues`
-  - **メール**：`coolcrist@gmail.com`
+  - **メール**：`aomeios.support@gmail.com`

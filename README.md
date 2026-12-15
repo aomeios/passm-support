@@ -12,7 +12,8 @@
   <a href="https://aomeios.github.io/passm-support/">🌐 <strong>Official Website / 官方網站</strong></a> ·
   <a href="https://aomeios.github.io/passm-support/support.html">🛟 <strong>Support &amp; FAQ / 客戶支援中心</strong></a> ·
   <a href="https://aomeios.github.io/passm-support/privacy.html">🔒 <strong>Privacy Policy / 隱私權政策</strong></a> ·
-  <a href="https://apps.apple.com/app/id6835392141"> <strong>App Store</strong></a>
+  <a href="https://apps.apple.com/app/id6835392141"> <strong>App Store</strong></a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.chris.passm">▶️ <strong>Google Play</strong></a>
 </p>
 
 ---
@@ -22,7 +23,7 @@
 - **Official Support & FAQ Web Page / 支援與常見問題專頁**：  
   👉 **[https://aomeios.github.io/passm-support/support.html](https://aomeios.github.io/passm-support/support.html)**
 - **Direct Support Email / 官方客服信箱（無須 GitHub 帳號）**：  
-  📧 **[coolcrist@gmail.com](mailto:coolcrist@gmail.com)**
+  📧 **[aomeios.support@gmail.com](mailto:aomeios.support@gmail.com)**
 - **Public Issue Tracker / 公開問題追蹤與功能建議**：  
   🛠️ **[GitHub Issues](https://github.com/aomeios/passm-support/issues)**
 

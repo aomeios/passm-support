@@ -21,7 +21,7 @@
 - **官方支援網頁**：  
   `https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
 - **客服聯絡信箱（Support Email）**：  
-  `coolcrist@gmail.com`
+  `aomeios.support@gmail.com`
 
 回報問題時，建議僅提供以下**非敏感環境資訊**以加速排查：
 - 平台與系統版本（例如：iOS 18.2 / Android 15）
