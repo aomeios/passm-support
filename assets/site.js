@@ -27,7 +27,7 @@
         "",
         "• 平台與系統版本（如 iOS 18.7 / iOS 26 / Android 15）：",
         "• 手機或平板型號（如 iPhone 16 Pro / iPad Pro / Pixel 9）：",
-        "• PassM 版本號（預設 1.1.0）：",
+        "• PassM 版本號（預設 1.1.1）：",
         "• 問題發生步驟與畫面提示訊息：",
         "",
         "---",
@@ -40,7 +40,7 @@
         "",
         "• OS とバージョン（例：iOS 18.7 / iOS 26 / Android 15）：",
         "• 端末モデル（例：iPhone 16 Pro / iPad Pro / Pixel 9）：",
-        "• PassM バージョン（例：1.1.0）：",
+        "• PassM バージョン（例：1.1.1）：",
         "• 発生手順と表示されたエラーメッセージ：",
         "",
         "---",
@@ -53,7 +53,7 @@
         "",
         "• OS & Version (e.g., iOS 18.7 / iOS 26 / Android 15):",
         "• Device Model (e.g., iPhone 16 Pro / iPad Pro / Pixel 9):",
-        "• PassM App Version (e.g., 1.1.0):",
+        "• PassM App Version (e.g., 1.1.1):",
         "• Steps to Reproduce & Displayed Message:",
         "",
         "---",
@@ -126,6 +126,54 @@
     var href = buildMailtoHref(lang);
     for (var j = 0; j < mailBtns.length; j++) {
       mailBtns[j].setAttribute("href", href);
+    }
+
+    var showcaseVideo = document.getElementById("showcase-video");
+    if (showcaseVideo && showcaseVideo.getAttribute("data-current-lang") !== lang) {
+      var keepPaused = showcaseVideo.paused && showcaseVideo.hasAttribute("data-current-lang");
+      showcaseVideo.setAttribute("data-current-lang", lang);
+      showcaseVideo.setAttribute("poster", "./assets/preview-poster-" + lang + ".jpg");
+      showcaseVideo.setAttribute("src", "./assets/preview-" + lang + ".mp4");
+      showcaseVideo.load();
+      if (!keepPaused) {
+        var playPromise = showcaseVideo.play();
+        if (playPromise && typeof playPromise.catch === "function") {
+          playPromise.catch(function () {});
+        }
+      }
+    }
+
+    var screenAlts = {
+      vault: {
+        zh: "PassM 密碼庫總覽與多元機密型別介面",
+        en: "PassM Unified Vault Overview & Secret Categories",
+        ja: "PassM 保管庫一覧と4種の機密カテゴリ画面"
+      },
+      card: {
+        zh: "PassM 信用卡遮罩與 CVV 15 秒自動隱藏介面",
+        en: "PassM Masked Payment Card & 15-Second Auto-Hide CVV",
+        ja: "PassM クレジットカードマスク表示と15秒自動非表示画面"
+      },
+      audit: {
+        zh: "PassM 100% 裝置端離線密碼健康度審計介面",
+        en: "PassM 100% On-Device Offline Security Audit Score",
+        ja: "PassM 完全オフラインのセキュリティ診断スコア画面"
+      },
+      settings: {
+        zh: "PassM 設定、買斷制升級與安全偏好介面",
+        en: "PassM Settings, Pro Lifetime Unlock & Auto-Lock Controls",
+        ja: "PassM 設定・Pro買い切り解除・自動ロック管理画面"
+      }
+    };
+    var screenImgs = document.querySelectorAll(".showcase-screen-img[data-screen]");
+    for (var s = 0; s < screenImgs.length; s++) {
+      var key = screenImgs[s].getAttribute("data-screen");
+      if (key) {
+        screenImgs[s].setAttribute("src", "./assets/screen-" + key + "-" + lang + ".jpg");
+        if (screenAlts[key] && screenAlts[key][lang]) {
+          screenImgs[s].setAttribute("alt", screenAlts[key][lang]);
+        }
+      }
     }
 
     var searchInput = document.getElementById("faq-search");

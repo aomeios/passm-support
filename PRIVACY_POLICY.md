@@ -1,7 +1,7 @@
 # PassM 隱私權政策 (Privacy Policy / プライバシーポリシー)
 
-**最後更新日期 / Last Updated / 最終更新日**：2026-11-26  
-**適用產品 / Applicable Product**：PassM（iOS / Android）
+**最後更新日期 / Last Updated / 最終更新日**：2026-12-15  
+**適用產品 / Applicable Product**：PassM（iOS / iPadOS / Android）
 
 ---
 
@@ -36,7 +36,7 @@ PassM 是一款純離線、零知識（Zero-Knowledge）的本地密碼與私密
 
 ### 6. 聯絡我們
 若您對本隱私權政策或產品安全性有任何疑問，請透過以下公開管道聯繫我們（**切勿在信件或問題單中提供您的主密碼或 `.passmbak` 備份檔**）：
-- **客服與支援頁面**：`https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
+- **客服與支援頁面**：`https://aomeios.github.io/passm-support/support.html`
 - **公開問題回報（GitHub Issues）**：`https://github.com/aomeios/passm-support/issues`
 - **聯絡信箱**：`aomeios.support@gmail.com`
 
@@ -71,7 +71,7 @@ PassM is a strictly offline, zero-knowledge local password and secret manager. *
 
 ### 6. Contact Us
 If you have any questions regarding this Privacy Policy, please contact us (**never include your Master Password or `.passmbak` backup files**):
-- **Support Page**: `https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
+- **Support Page**: `https://aomeios.github.io/passm-support/support.html`
 - **Issue Tracker**: `https://github.com/aomeios/passm-support/issues`
 - **Email**: `aomeios.support@gmail.com`
 
@@ -98,6 +98,6 @@ PassM は完全オフライン・ゼロ知識（Zero-Knowledge）設計のロー
 ### 4. アプリ内課金（PassM Pro）とお問い合わせ
 - PassM Pro（買い切り）の決済は Apple App Store（`StoreKit 2`）または Google Play（`BillingClient`）によって直接処理され、開発者が決済情報を取得することはありません。
 - お問い合わせ先（**マスターパスワードや `.passmbak` バックアップファイルは絶対に送信しないでください**）：
-  - **サポートページ**：`https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
+  - **サポートページ**：`https://aomeios.github.io/passm-support/support.html`
   - **GitHub Issues**：`https://github.com/aomeios/passm-support/issues`
   - **メール**：`aomeios.support@gmail.com`

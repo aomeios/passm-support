@@ -1,7 +1,7 @@
 # PassM 客戶支援與安全回報指南 (Support & No-Secret Reporting Guide)
 
-**最後更新日期 / Last Updated**：2026-11-26  
-**適用平台 / Platforms**：iOS / Android
+**最後更新日期 / Last Updated**：2026-12-15  
+**適用平台 / Platforms**：iOS / iPadOS / Android（v1.1.1）
 
 ---
 
@@ -18,8 +18,8 @@
 
 - **公開問題追蹤單（GitHub Issues，推薦）**：  
   `https://github.com/aomeios/passm-support/issues`
-- **官方支援網頁**：  
-  `https://github.com/aomeios/passm-support/blob/main/SUPPORT.md`
+- **官方支援網頁（Official Support & FAQ Center）**：  
+  `https://aomeios.github.io/passm-support/support.html`
 - **客服聯絡信箱（Support Email）**：  
   `aomeios.support@gmail.com`
 
@@ -33,7 +33,7 @@
 
 ## 2. 常見問題排除 (FAQ & Troubleshooting)
 
-### Q1：購買 PassM Pro 後重裝 App 或更換手機，如何恢復 Pro 資格？
+### Q1：購買 $19.99 USD PassM Pro 永久專業版後重裝 App 或更換手機，如何恢復 Pro 資格？
 - 請確保裝置已登入當初購買時使用的 **Apple ID（App Store）** 或 **Google Play 帳號**，並保持網路連線。
 - 開啟 PassM ➔ 前往 **「設定 (Settings)」** ➔ **「PassM Pro」** 區塊 ➔ 點擊 **「恢復購買 (Restore Purchases)」**。
 - 系統向商店核對有效交易後，即會自動解鎖無限筆數並寫入本機硬體安全快取。

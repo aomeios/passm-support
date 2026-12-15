@@ -5,11 +5,11 @@
 <h1 align="center">PassM — Local Hardware-Encrypted Password Vault</h1>
 
 <p align="center">
-  <strong>100% 離線零知識硬體加密密碼庫 · Zero Servers · Zero Subscriptions · iOS / iPadOS / Android</strong>
+  <strong>v1.1.1 · 100% 離線零知識硬體加密密碼庫 · Zero Servers · Zero Subscriptions · iOS / iPadOS / Android</strong>
 </p>
 
 <p align="center">
-  <a href="https://aomeios.github.io/passm-support/">🌐 <strong>Official Website / 官方網站</strong></a> ·
+  <a href="https://aomeios.github.io/passm-support/">🌐 <strong>Official Website &amp; Live App Preview / 官方網站與實機動態預覽</strong></a> ·
   <a href="https://aomeios.github.io/passm-support/support.html">🛟 <strong>Support &amp; FAQ / 客戶支援中心</strong></a> ·
   <a href="https://aomeios.github.io/passm-support/privacy.html">🔒 <strong>Privacy Policy / 隱私權政策</strong></a> ·
   <a href="https://apps.apple.com/app/id6835392141"> <strong>App Store</strong></a> ·

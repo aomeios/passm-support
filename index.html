@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';">
   <title>PassM — 100% Offline Hardware-Encrypted Password Vault</title>
   <meta name="description" content="PassM is a 100% offline, zero-knowledge hardware-encrypted password, TOTP 2FA, credit card, and secure note vault for iOS and Android. No cloud, no subscriptions. 完全オフライン・買い切り型のパスワード管理・パスワード帳アプリ。">
   <link rel="canonical" href="https://aomeios.github.io/passm-support/">
@@ -39,6 +39,11 @@
           <span data-lang="zh">產品首頁</span>
           <span data-lang="en">Overview</span>
           <span data-lang="ja">ホーム</span>
+        </a>
+        <a href="#showcase">
+          <span data-lang="zh">實機預覽</span>
+          <span data-lang="en">Live Preview</span>
+          <span data-lang="ja">動作プレビュー</span>
         </a>
         <a href="#security">
           <span data-lang="zh">安全架構</span>
@@ -76,9 +81,9 @@
         <img src="./assets/icon.png" alt="PassM Vault Shield" class="hero-icon">
         <div>
           <span class="eyebrow">
-            <span data-lang="zh">🛡️ 零伺服器・零帳號・零月費訂閱</span>
-            <span data-lang="en">🛡️ Zero Servers · Zero Accounts · Zero Subscriptions</span>
-            <span data-lang="ja">🛡️ サーバーなし・アカウント不要・サブスクなし</span>
+            <span data-lang="zh">🛡️ v1.1.1 雙平台正式版 · 零伺服器・零帳號・零月費訂閱</span>
+            <span data-lang="en">🛡️ v1.1.1 for iOS &amp; Android · Zero Servers · Zero Accounts · Zero Subscriptions</span>
+            <span data-lang="ja">🛡️ v1.1.1 両OS対応 · サーバーなし・アカウント不要・サブスクなし</span>
           </span>
         </div>
 
@@ -144,6 +149,118 @@
             <span data-lang="zh">免費享 100 筆全功能，一次買斷終身無限容量</span>
             <span data-lang="en">Free up to 100 items forever; one-time Pro unlock</span>
             <span data-lang="ja">100件まで永久無料・買い切りで無制限解放</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Product Animation & UI Showcase -->
+    <section id="showcase" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-lang="zh">真實介面動態預覽與黑金工藝設計</h2>
+          <h2 data-lang="en">Live App Walkthrough &amp; Obsidian-Gold Craft</h2>
+          <h2 data-lang="ja">実機動作プレビュー＆黒金デザイン</h2>
+          <p data-lang="zh">100% 原生 SwiftUI 與 Jetpack Compose 打造，切換右上角語系即可同步預覽繁中、英文與日文原生操作畫面。</p>
+          <p data-lang="en">Built 100% natively with SwiftUI and Jetpack Compose. Switch languages at the top right to preview localized live vault workflows.</p>
+          <p data-lang="ja">100% ネイティブ SwiftUI &amp; Jetpack Compose 設計。右上の言語切替に連動して日本語・英語・繁体字の実画面プレビューをご確認いただけます。</p>
+        </div>
+
+        <div class="showcase-layout">
+          <div class="showcase-stage">
+            <div class="showcase-video-frame">
+              <video
+                id="showcase-video"
+                class="showcase-video"
+                width="540"
+                height="1170"
+                src="./assets/preview-zh.mp4"
+                poster="./assets/preview-poster-zh.jpg"
+                autoplay
+                muted
+                loop
+                playsinline
+                controls
+                preload="metadata"
+              ></video>
+            </div>
+            <div class="showcase-video-meta">
+              <span data-lang="zh">🎬 24 秒滿版原生操作預覽（零浮水印 · 可開啟音效）</span>
+              <span data-lang="en">🎬 24s Native Vault Walkthrough (Zero Watermarks · Audio Available)</span>
+              <span data-lang="ja">🎬 24秒 ネイティブ動作プレビュー（透かしなし・音声再生対応）</span>
+            </div>
+            <div class="release-pill-box">
+              <div data-lang="zh">
+                <strong>✨ v1.1.1 雙平台升級重點</strong>
+                新增硬體封印智慧離線備份提醒（支援 7 / 14 / 30 天與靜音微圓點）、iOS 重裝原主密碼驗證重建金庫，並通過 iOS ⇄ Android 雙實機 <code>.passmbak</code> 全欄位無損互通燒機驗證。
+              </div>
+              <div data-lang="en">
+                <strong>✨ What's New in v1.1.1</strong>
+                Hardware-sealed smart offline backup reminders (7 / 14 / 30-day intervals &amp; snooze dot), password-verified vault rebuild after iOS reinstallation, and dual-device iOS ⇄ Android <code>.passmbak</code> parity verification.
+              </div>
+              <div data-lang="ja">
+                <strong>✨ v1.1.1 最新アップデート</strong>
+                ハードウェア封印スマートオフラインバックアップ通知（7/14/30日周期・ミュート対応）、iOS 再インストール時の元パスワード検証による保管庫再構築、iOS ⇄ Android 実機間 <code>.passmbak</code> 完全互換検証済み。
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-grid">
+            <article class="showcase-card">
+              <div class="showcase-thumb-wrap">
+                <img class="showcase-screen-img" data-screen="vault" src="./assets/screen-vault-zh.jpg" width="640" height="1391" loading="lazy" alt="PassM 密碼庫總覽介面">
+              </div>
+              <div class="showcase-card-body">
+                <h3 data-lang="zh">四大機密型別與分類檢索</h3>
+                <h3 data-lang="en">Unified Vault &amp; Instant Filter</h3>
+                <h3 data-lang="ja">4種の機密管理と高速フィルタ</h3>
+                <p data-lang="zh">登入帳密（含 TOTP 2FA）、信用卡、萬字安全筆記與互動勾選清單一站封存，列表查詢採零明文投影保護記憶體。</p>
+                <p data-lang="en">Logins (with TOTP 2FA), payment cards, encrypted notes, and interactive checklists — queried via zero-secret summary projections.</p>
+                <p data-lang="ja">ログイン（TOTP対応）・カード・暗号化メモ・チェックリストを一元管理。一覧表示中は機密平文をメモリに展開しません。</p>
+              </div>
+            </article>
+
+            <article class="showcase-card">
+              <div class="showcase-thumb-wrap">
+                <img class="showcase-screen-img" data-screen="card" src="./assets/screen-card-zh.jpg" width="640" height="1391" loading="lazy" alt="PassM 信用卡遮罩與自動隱藏介面">
+              </div>
+              <div class="showcase-card-body">
+                <h3 data-lang="zh">卡號遮罩與 15 秒防窺自動擦除</h3>
+                <h3 data-lang="en">Card Masking &amp; 15s Auto-Scrub</h3>
+                <h3 data-lang="ja">カード保護＆15秒自動メモリ消去</h3>
+                <p data-lang="zh">支援 Luhn 卡號校驗，揭露卡號或 CVV / PIN 後啟動 15 秒單調時鐘倒數，到期或退背景立即擦除顯示緩衝區。</p>
+                <p data-lang="en">Revealing card numbers or CVV/PIN starts a 15-second monotonic timer that automatically scrubs display buffers on timeout or backgrounding.</p>
+                <p data-lang="ja">カード番号や CVV / PIN の表示時は15秒タイマーが作動し、時間経過やバックグラウンド移行で表示バッファを即時消去します。</p>
+              </div>
+            </article>
+
+            <article class="showcase-card">
+              <div class="showcase-thumb-wrap">
+                <img class="showcase-screen-img" data-screen="audit" src="./assets/screen-audit-zh.jpg" width="640" height="1391" loading="lazy" alt="PassM 離線安全審計介面">
+              </div>
+              <div class="showcase-card-body">
+                <h3 data-lang="zh">100% 裝置端離線健康度審計</h3>
+                <h3 data-lang="en">100% On-Device Security Audit</h3>
+                <h3 data-lang="ja">完全オフラインの健全性スコア診断</h3>
+                <p data-lang="zh">零網路外傳即時掃描弱密碼、重複密碼、陳舊密碼與缺少 2FA 項目，比對完畢即刻清零暫存明文陣列。</p>
+                <p data-lang="en">Detects weak, reused, stale passwords, and accounts missing 2FA entirely offline — zeroizing temporary buffers right after scoring.</p>
+                <p data-lang="ja">外部通信ゼロで弱いパスワード・使い回し・古い項目・2FA未設定を検出し、診断直後に一時メモリをゼロ消去します。</p>
+              </div>
+            </article>
+
+            <article class="showcase-card">
+              <div class="showcase-thumb-wrap">
+                <img class="showcase-screen-img" data-screen="settings" src="./assets/screen-settings-zh.jpg" width="640" height="1391" loading="lazy" alt="PassM 安全偏好與買斷制設定介面">
+              </div>
+              <div class="showcase-card-body">
+                <h3 data-lang="zh">細緻自動上鎖與透明買斷設定</h3>
+                <h3 data-lang="en">Granular Auto-Lock &amp; Honest Pro</h3>
+                <h3 data-lang="ja">細やかな自動ロック＆買い切り管理</h3>
+                <p data-lang="zh">自由調整背景寬限期、前景閒置上鎖、剪貼簿自動清除秒數與離線備份提醒週期，並提供立即可見的恢復購買入口。</p>
+                <p data-lang="en">Customize background grace periods, idle lock, clipboard scrubbing, and backup reminder intervals — with one-tap Restore Purchases.</p>
+                <p data-lang="ja">自動ロック秒数、クリップボード消去、オフラインバックアップ通知周期を自在に設定。購入復元ボタンも常時アクセス可能です。</p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -330,7 +447,7 @@
             <div class="price-note">
               <span data-lang="zh">一次買斷・終身有效・支援同平台換機恢復購買</span>
               <span data-lang="en">One-time purchase · Own forever · Restore across devices</span>
-              <span data-lang="ja">1回の買い切り（日本ストア約 ¥3,000 前後・月額0円）・機種変更時の購入復元に対応</span>
+              <span data-lang="ja">1回の買い切り（月額0円・追加課金なし）・機種変更時の購入復元に対応</span>
             </div>
             <ul class="check-list">
               <li>
